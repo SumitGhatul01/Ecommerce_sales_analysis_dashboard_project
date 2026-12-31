@@ -30,4 +30,5 @@ An interactive Ecommerce Sales Analysis Dashboard developed using Microsoft Exce
 To analyze ecommerce sales performance and identify business trends using an interactive Excel dashboard.
 
 ## Dashboard Preview
-![Ecommerce Sales Dashboard](Dashboard_Screenshot.png)
+
+![Ecommerce Sales Dashboard](Ecommerce_sales_analysis_dashboard_pic1.webp)
