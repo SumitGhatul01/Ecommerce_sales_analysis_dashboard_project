@@ -31,4 +31,4 @@ To analyze ecommerce sales performance and identify business trends using an int
 
 ## Dashboard Preview
 
-![Ecommerce Sales Dashboard](Ecommerce_sales_analysis_dashboard_pic1.webp)
+![Ecommerce Sales Dashboard](Ecommerce_sales_analysis_dashboard_pic1.png)
